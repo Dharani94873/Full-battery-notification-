@@ -1,0 +1,6 @@
+{
+  "name": "Battery Alarm Pro",
+  "description": "Professional battery full charge notification, ringtone, and voice alarm system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
